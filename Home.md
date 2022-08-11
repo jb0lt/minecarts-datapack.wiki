@@ -4,4 +4,11 @@
 ***
 
 ## Security:
-Make sure to read our definitely real [TOS](https://github.com/jb0lt/minecarts-datapack.wiki.git) and [privacy policy](https://github.com/jb0lt/minecarts-datapack.wiki.git)
+Make sure to read our definitely real [TOS](https://github.com/jb0lt/minecarts-datapack.wiki.git) and [privacy * policy](https://github.com/jb0lt/minecarts-datapack.wiki.git)
+
+***
+
+## Goals:
+Make as many minecarts as possible
+Look epic while doing it
+Have a ridiculous datapack at the end
