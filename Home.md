@@ -4,4 +4,4 @@
 ***
 
 ## Security:
-Make sure to read are definitely real TOS and privacy policy
+Make sure to read our definitely real TOS and privacy policy
