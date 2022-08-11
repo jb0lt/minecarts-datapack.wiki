@@ -10,5 +10,5 @@ Make sure to read our definitely real [TOS](https://github.com/jb0lt/minecarts-d
 
 ## Goals:
 Make as many minecarts as possible
-Look epic while doing it
+ Look epic while doing it
 Have a ridiculous datapack at the end
