@@ -4,4 +4,4 @@
 ***
 
 ## Security:
-Make sure to read our definitely real TOS and privacy policy
+Make sure to read our definitely real [TOS](https://github.com/jb0lt/minecarts-datapack.wiki.git) and privacy policy
