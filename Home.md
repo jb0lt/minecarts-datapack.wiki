@@ -3,3 +3,5 @@
 
 ***
 
+## Security:
+Make sure to read are definitely real TOS and privacy policy
