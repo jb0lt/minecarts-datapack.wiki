@@ -1,1 +1,1 @@
-This is a step-by-step guide to ripping me off
+This is a step-by-step guide to ripping me off (WIP)
