@@ -1,4 +1,4 @@
-This is the main about and has links to almost all other about pages (almost because some have links on other pages)
+This is the main about page and has links to almost all other about pages (almost because some have links on other pages)
 
 ***
 
@@ -8,7 +8,15 @@ Use /function and a list should appear, the names of the functions are self expl
 
 ***
 
-### minecart abilities:
+### Minecart abilities:
+* barrels are barrels
+* bedrock can't be destroyed in survival
+* blast furnace/smoker are like furnace minecarts
+* lightning rods get constantly struck by lightning
+* moss block/sculk catalyst grow  moss/sculk
+* note blocks play a note if the block under the rail is a redstone block
+* rails will ride forever and I'll give you an applause if you can make it turn
+* stonecutter doesn't work for serial killers
 
 ***
 
