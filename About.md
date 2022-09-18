@@ -19,4 +19,4 @@ Use /function and a list should appear, the names of the functions are self expl
 * stonecutter doesn't work for serial killers
 
 ***
-
+[about legacy page](https://github.com/jb0lt/minecarts-datapack/wiki/About-legacy)
